@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedantu - Online Quiz</title>
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <header class="quiz-header">
+        <h2>Vedantu<span>.</span></h2>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+    <main class="quiz-container">
+
+        <div class="quiz-heading">
+            <p>TEST YOUR KNOWLEDGE</p>
+            <h1>HTML &amp; CSS Quiz</h1>
+            <span>Answer each question to check your web development basics.</span>
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 5</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+
+            <div class="quiz-progress">
+                <div id="progress-fill" role="progressbar"
+                     aria-label="Quiz progress" aria-valuemin="0"
+                     aria-valuemax="100" aria-valuenow="0"></div>
+            </div>
+
+            <h2 id="question" tabindex="-1">Loading question...</h2>
+
+            <div class="options" id="options" role="group"
+                 aria-label="Answer choices"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-button" type="button" onclick="nextQuestion()" disabled>
+                Next Question →
+            </button>
+
+        </div>
+
+        <div class="result-card" id="result-card" tabindex="-1" hidden>
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your final score is:</p>
+
+            <h2 id="final-score">0/5</h2>
+
+            <p id="result-message"></p>
+
+            <button type="button" onclick="restartQuiz()">Try Again</button>
+
+            <div class="result-links">
+                <a href="performance.html">View Performance</a>
+                <a href="dashboard.html">Back to Dashboard</a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>

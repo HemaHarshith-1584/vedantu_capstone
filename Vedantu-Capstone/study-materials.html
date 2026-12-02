@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Materials | Vedantu</title>
+    <link rel="stylesheet" href="css/study-materials.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="dashboard.html" class="logo">Vedantu</a>
+    <a href="dashboard.html" class="back-link">← Dashboard</a>
+</header>
+
+<main class="container">
+
+    <section class="heading">
+        <span>LEARNING RESOURCES</span>
+        <h1>Study Materials</h1>
+        <p>Access your notes, learning resources and practice worksheets.</p>
+    </section>
+
+    <div class="search-area">
+        <input type="text" id="searchInput"
+               placeholder="Search study materials..."
+               oninput="filterMaterials()">
+
+        <select id="categoryFilter" onchange="filterMaterials()">
+            <option value="All">All Subjects</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Mathematics">Mathematics</option>
+        </select>
+    </div>
+
+    <section class="materials-grid" id="materialsGrid"></section>
+
+</main>
+
+<script src="js/study-materials.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Classes | Vedantu Learning</title>
+    <link rel="stylesheet" href="css/live-classes.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="logo">Vedantu<span>.</span></a>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="live-classes.html" class="active">Live Classes</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="quiz.html">Quizzes</a>
+    </nav>
+    <div class="student">👤 Hema Harshith</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div>
+            <p class="tag">VEDANTU LIVE LEARNING</p>
+            <h1>Learn Live. Learn Better. 🎥</h1>
+            <p>Attend interactive classes, connect with instructors and improve your skills.</p>
+        </div>
+        <div class="hero-icon">🎓</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h2>04</h2>
+            <p>Upcoming Classes</p>
+        </div>
+        <div class="stat-card">
+            <h2>12</h2>
+            <p>Completed Classes</p>
+        </div>
+        <div class="stat-card">
+            <h2>08</h2>
+            <p>Hours of Learning</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="heading">
+            <div>
+                <h2>Upcoming Live Classes</h2>
+                <p>Don't miss your scheduled learning sessions.</p>
+            </div>
+            <span class="live-label">● LIVE SCHEDULE</span>
+        </div>
+
+        <div class="class-grid" id="upcomingClasses">
+
+            <article class="class-card">
+                <div class="class-banner blue">🌐</div>
+                <div class="class-content">
+                    <span class="subject">WEB DEVELOPMENT</span>
+                    <h3>Advanced HTML & CSS</h3>
+                    <p>👨‍🏫 Web Development Instructor</p>
+                    <p>📅 December 3, 2026</p>
+                    <p>🕙 10:00 AM - 11:00 AM</p>
+                    <button onclick="joinClass('Advanced HTML & CSS')">Join Class →</button>
+                </div>
+            </article>
+
+            <article class="class-card">
+                <div class="class-banner purple">💻</div>
+                <div class="class-content">
+                    <span class="subject">PROGRAMMING</span>
+                    <h3>JavaScript Fundamentals</h3>
+                    <p>👨‍🏫 Programming Instructor</p>
+                    <p>📅 December 4, 2026</p>
+                    <p>🕑 02:00 PM - 03:00 PM</p>
+                    <button onclick="joinClass('JavaScript Fundamentals')">Join Class →</button>
+                </div>
+            </article>
+
+            <article class="class-card">
+                <div class="class-banner orange">🐍</div>
+                <div class="class-content">
+                    <span class="subject">PROGRAMMING</span>
+                    <h3>Python Programming</h3>
+                    <p>👨‍🏫 Python Instructor</p>
+                    <p>📅 December 5, 2026</p>
+                    <p>🕚 11:00 AM - 12:00 PM</p>
+                    <button onclick="joinClass('Python Programming')">Join Class →</button>
+                </div>
+            </article>
+
+            <article class="class-card">
+                <div class="class-banner green">🧠</div>
+                <div class="class-content">
+                    <span class="subject">PRACTICE SESSION</span>
+                    <h3>Programming Problem Solving</h3>
+                    <p>👨‍🏫 Coding Instructor</p>
+                    <p>📅 December 6, 2026</p>
+                    <p>🕓 04:00 PM - 05:00 PM</p>
+                    <button onclick="joinClass('Programming Problem Solving')">Join Class →</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="heading">
+            <div>
+                <h2>Completed Classes</h2>
+                <p>Review your previous learning sessions.</p>
+            </div>
+        </div>
+
+        <div class="completed-card">
+            <div class="completed-icon">✓</div>
+            <div>
+                <h3>Introduction to HTML</h3>
+                <p>Completed on November 28, 2026</p>
+            </div>
+            <span>Completed</span>
+        </div>
+
+        <div class="completed-card">
+            <div class="completed-icon">✓</div>
+            <div>
+                <h3>CSS Basics and Selectors</h3>
+                <p>Completed on November 30, 2026</p>
+            </div>
+            <span>Completed</span>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Vedantu Learning Platform | Capstone Project Demo
+    </footer>
+
+</main>
+
+<!-- Class Information Modal -->
+<div class="modal" id="classModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeModal()">×</button>
+        <div class="modal-icon">🎥</div>
+        <h2 id="modalTitle">Class Details</h2>
+        <p>Your selected class is ready.</p>
+        <div class="demo-notice">
+            This is a frontend demonstration. Actual live video classes require integration with a video conferencing service.
+        </div>
+        <button class="modal-button" onclick="closeModal()">Okay, Got It</button>
+    </div>
+</div>
+
+<script src="js/live-classes.js"></script>
+</body>
+</html>

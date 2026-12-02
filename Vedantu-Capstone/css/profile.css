@@ -1,0 +1,256 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fc;
+    color: #26334d;
+}
+
+.navbar {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    color: #1769e0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ff8b35;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #59647a;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #818ba0;
+}
+
+.profile-card,
+.learning-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #1769e0;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.profile-header h2 {
+    margin-bottom: 8px;
+}
+
+.profile-header p {
+    color: #858da0;
+    margin-bottom: 8px;
+}
+
+.active-status {
+    color: #159957;
+    font-size: 13px;
+}
+
+.profile-details {
+    padding-top: 25px;
+}
+
+.profile-details h3 {
+    margin-bottom: 22px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.detail-grid label {
+    color: #8b93a5;
+    font-size: 13px;
+}
+
+.detail-grid p {
+    margin-top: 8px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.edit-btn,
+.save-btn {
+    background: #1769e0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 22px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.learning-card h3 {
+    margin-bottom: 25px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-grid h2 {
+    color: #1769e0;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.summary-grid p {
+    color: #818ba0;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8b93a5;
+    font-size: 13px;
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 430px;
+    position: relative;
+}
+
+.modal-content h2 {
+    margin-bottom: 8px;
+}
+
+.modal-content p {
+    color: #858da0;
+    margin-bottom: 20px;
+}
+
+.modal-content label {
+    display: block;
+    font-size: 13px;
+    margin: 13px 0 7px;
+}
+
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce2ed;
+    border-radius: 7px;
+    outline: none;
+}
+
+.modal-content input:focus,
+.modal-content select:focus {
+    border-color: #1769e0;
+}
+
+.save-btn {
+    width: 100%;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+@media(max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .detail-grid,
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header {
+        align-items: flex-start;
+    }
+}

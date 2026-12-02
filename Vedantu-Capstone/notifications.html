@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications | Vedantu</title>
+    <link rel="stylesheet" href="css/notifications.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="dashboard.html" class="logo">Vedantu<span>.</span></a>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="live-classes.html">Live Classes</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <div>
+            <span class="tag">STUDENT ACTIVITY</span>
+            <h1>Notifications 🔔</h1>
+            <p>Stay updated with your learning activities.</p>
+        </div>
+        <div class="bell-icon">🔔</div>
+    </section>
+
+    <section class="notification-summary">
+        <div>
+            <h2 id="totalCount">5</h2>
+            <p>Total Notifications</p>
+        </div>
+        <div>
+            <h2 id="unreadCount">5</h2>
+            <p>Unread Notifications</p>
+        </div>
+    </section>
+
+    <section class="notification-section">
+
+        <div class="section-heading">
+            <div>
+                <h2>All Notifications</h2>
+                <p>Your latest learning updates</p>
+            </div>
+
+            <div class="actions">
+                <button onclick="markAllRead()">Mark All Read</button>
+                <button class="clear-btn" onclick="clearAll()">Clear All</button>
+            </div>
+        </div>
+
+        <div id="notificationList"></div>
+
+    </section>
+
+    <footer>
+        © 2026 Vedantu Learning Platform | Capstone Project Demo
+    </footer>
+
+</main>
+
+<script src="js/notifications.js"></script>
+</body>
+</html>

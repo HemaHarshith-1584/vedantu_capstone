@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Learning | Vedantu</title>
+    <link rel="stylesheet" href="css/course.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="logo">Vedantu</a>
+    <a href="dashboard.html" class="back-btn">← Dashboard</a>
+</header>
+
+<main class="container">
+
+    <section class="course-heading">
+        <div>
+            <span class="tag">MY LEARNING</span>
+            <h1 id="courseTitle">HTML & CSS Masterclass</h1>
+            <p>Learn step by step with lessons and practical examples.</p>
+        </div>
+        <div class="progress-box">
+            <strong id="progressText">0% Completed</strong>
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="learning-layout">
+
+        <div class="lesson-area">
+            <div class="video-box">
+                <div class="play-icon">▶</div>
+                <h2 id="lessonTitle">Introduction to HTML</h2>
+                <p>Video lesson preview</p>
+            </div>
+
+            <div class="lesson-details">
+                <h2 id="detailTitle">Introduction to HTML</h2>
+                <p id="lessonDescription">
+                    Learn what HTML is and how it is used to create web pages.
+                </p>
+
+                <h3>Lesson Notes</h3>
+                <div id="lessonNotes">
+                    HTML stands for HyperText Markup Language. It provides
+                    the structure of a web page using elements and tags.
+                </div>
+
+                <button id="completeBtn" onclick="completeLesson()">
+                    Mark Lesson as Completed
+                </button>
+            </div>
+        </div>
+
+        <aside class="lesson-list">
+            <h2>Course Content</h2>
+            <p id="lessonCount">0 Lessons</p>
+            <div id="lessons"></div>
+        </aside>
+
+    </section>
+
+</main>
+
+<script src="js/course.js"></script>
+</body>
+</html>

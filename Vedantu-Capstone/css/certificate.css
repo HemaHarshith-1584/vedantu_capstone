@@ -1,0 +1,375 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: #f5f7fb;
+    color: #252b42;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px max(6%, calc((100% - 1120px) / 2));
+    background: #fff;
+    border-bottom: 1px solid #e8eaf0;
+}
+
+.brand {
+    color: #5145cd;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.brand span {
+    color: #ff9d43;
+}
+
+.back-link {
+    color: #5145cd;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.page-shell {
+    width: min(1120px, 90%);
+    margin: 40px auto 60px;
+}
+
+.page-intro {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    margin-bottom: 10px;
+    color: #5145cd;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.page-intro h1 {
+    margin-bottom: 10px;
+    font-size: clamp(28px, 4vw, 36px);
+}
+
+.page-intro > p:last-child,
+.panel-heading p {
+    color: #85889a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.certificate-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.summary-card,
+.panel {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.summary-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    background: #f0eeff;
+    border-radius: 13px;
+    font-size: 24px;
+}
+
+.summary-card strong {
+    color: #5145cd;
+    font-size: 25px;
+}
+
+.summary-card p {
+    margin-top: 4px;
+    color: #85889a;
+    font-size: 13px;
+}
+
+.panel {
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.panel-heading {
+    margin-bottom: 14px;
+}
+
+.panel-heading h2 {
+    margin-bottom: 6px;
+    font-size: 19px;
+}
+
+.certificate-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.certificate-list-item,
+.course-progress-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px;
+    border: 1px solid #ececf4;
+    border-radius: 11px;
+}
+
+.certificate-list-item {
+    width: 100%;
+    background: white;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.certificate-list-item:hover,
+.certificate-list-item:focus-visible {
+    border-color: #b8b2ff;
+    background: #faf9ff;
+}
+
+.list-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    place-items: center;
+    background: #fff3da;
+    border-radius: 11px;
+    font-size: 21px;
+}
+
+.list-details {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.list-details strong {
+    font-size: 14px;
+}
+
+.list-details small {
+    color: #85889a;
+    font-size: 12px;
+}
+
+.open-indicator {
+    color: #5145cd;
+    font-size: 18px;
+}
+
+.empty-state {
+    padding: 12px 0;
+    color: #85889a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.course-progress-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.course-progress-item {
+    display: block;
+}
+
+.course-progress-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 11px;
+    font-size: 13px;
+}
+
+.course-progress-label span {
+    color: #5145cd;
+    font-weight: bold;
+}
+
+.progress-track {
+    height: 8px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    background: #eeeeF5;
+    border-radius: 12px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #5145cd, #9288ff);
+    border-radius: inherit;
+}
+
+.course-progress-item small {
+    color: #85889a;
+    font-size: 11px;
+}
+
+.certificate-preview {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.certificate-border {
+    padding: clamp(24px, 6vw, 64px);
+    background: #fff;
+    border: 8px double #c1a14a;
+    outline: 1px solid #e4d7ad;
+    outline-offset: -17px;
+    box-shadow: 0 8px 26px rgba(30, 30, 50, 0.08);
+}
+
+.certificate-brand,
+.certificate-kicker {
+    color: #5145cd;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.certificate-brand {
+    font-size: 14px;
+}
+
+.certificate-medal {
+    display: block;
+    margin: 20px 0;
+    font-size: 48px;
+}
+
+.certificate-kicker {
+    margin-bottom: 15px;
+    color: #b08a28;
+    font-size: 12px;
+}
+
+.certificate-border h2 {
+    color: #55516e;
+    font-size: clamp(16px, 3vw, 22px);
+    font-weight: normal;
+}
+
+.recipient-name {
+    margin: 18px 0;
+    color: #252b42;
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-style: italic;
+}
+
+.certificate-copy,
+.certificate-date {
+    color: #777;
+    font-size: 14px;
+}
+
+.certificate-border h3 {
+    margin: 12px 0 22px;
+    color: #5145cd;
+    font-size: clamp(20px, 4vw, 30px);
+}
+
+.print-button {
+    margin-top: 22px;
+    padding: 13px 20px;
+    background: #5145cd;
+    border: 0;
+    border-radius: 9px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.print-button:hover {
+    background: #4034b5;
+}
+
+@media (max-width: 650px) {
+    .page-header {
+        padding: 17px 5%;
+    }
+
+    .page-shell {
+        width: 92%;
+        margin-top: 28px;
+    }
+
+    .certificate-list,
+    .course-progress-list {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .page-header,
+    .page-intro,
+    .certificate-stats,
+    .panel,
+    .print-button {
+        display: none !important;
+    }
+
+    .page-shell {
+        width: 100%;
+        margin: 0;
+    }
+
+    .certificate-preview {
+        display: block !important;
+        margin: 0;
+        padding: 12mm;
+    }
+
+    .certificate-border {
+        min-height: 180mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-shadow: none;
+    }
+}

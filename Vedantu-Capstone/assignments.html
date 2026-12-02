@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedantu - Assignments</title>
+    <link rel="stylesheet" href="css/assignments.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>Vedantu<span>.</span></h2>
+    <a href="dashboard.html">← Dashboard</a>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <p>STUDENT LEARNING PORTAL</p>
+        <h1>My Assignments</h1>
+        <span>Complete your tasks and track your submissions.</span>
+    </div>
+
+    <section class="summary">
+        <div>
+            <h2 id="total-count">3</h2>
+            <p>Total Assignments</p>
+        </div>
+        <div>
+            <h2 id="pending-count">3</h2>
+            <p>Pending</p>
+        </div>
+        <div>
+            <h2 id="submitted-count">0</h2>
+            <p>Submitted</p>
+        </div>
+    </section>
+
+    <section class="assignment-list" id="assignment-list">
+
+        <div class="assignment-card">
+            <div class="assignment-top">
+                <span class="subject">Mathematics</span>
+                <span class="status pending">Pending</span>
+            </div>
+            <h2>Algebra Practice Worksheet</h2>
+            <p>Complete the algebra questions and show your working steps.</p>
+            <p class="due">Due Date: 5 December 2026</p>
+            <button onclick="openSubmission(0)">Submit Assignment</button>
+        </div>
+
+        <div class="assignment-card">
+            <div class="assignment-top">
+                <span class="subject">Science</span>
+                <span class="status pending">Pending</span>
+            </div>
+            <h2>Physics Worksheet</h2>
+            <p>Answer the questions related to motion and force.</p>
+            <p class="due">Due Date: 7 December 2026</p>
+            <button onclick="openSubmission(1)">Submit Assignment</button>
+        </div>
+
+        <div class="assignment-card">
+            <div class="assignment-top">
+                <span class="subject">Computer Science</span>
+                <span class="status pending">Pending</span>
+            </div>
+            <h2>Programming Fundamentals</h2>
+            <p>Write basic programs and explain their output.</p>
+            <p class="due">Due Date: 10 December 2026</p>
+            <button onclick="openSubmission(2)">Submit Assignment</button>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- SUBMISSION MODAL -->
+<div class="modal" id="submission-modal">
+
+    <div class="modal-content">
+
+        <button class="close-btn" onclick="closeSubmission()">×</button>
+
+        <h2>Submit Assignment</h2>
+        <p id="selected-assignment"></p>
+
+        <form id="assignment-form">
+
+            <label for="student-name">Student Name</label>
+            <input type="text" id="student-name" required
+                placeholder="Enter your name">
+
+            <label for="assignment-file">Upload Assignment</label>
+            <input type="file" id="assignment-file"
+                accept=".pdf,.doc,.docx,.txt" required>
+
+            <p class="file-help">Accepted formats: PDF, DOC, DOCX, TXT</p>
+
+            <button type="submit">Submit Now</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/assignments.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedantu | Student Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>Vedantu<span>.</span></h2>
+        </div>
+
+        <div class="student-mini-profile">
+            <div class="avatar">H</div>
+            <div>
+                <h3 id="sidebarStudentName">Student</h3>
+                <p>Student Account</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="course.html">📚 My Courses</a>
+            <a href="live-classes.html">🎥 Live Classes</a>
+            <a href="assignments.html">📝 Assignments</a>
+            <a href="quiz.html">❓ Quizzes</a>
+            <a href="study-materials.html">📖 Study Materials</a>
+            <a href="performance.html">📊 My Performance</a>
+            <a href="progress-report.html">📈 Progress Report</a>
+            <a href="certificate.html">🏆 My Certificate</a>
+            <a href="profile.html">👤 My Profile</a>
+
+            <a href="notifications.html" class="notification-link">
+                🔔 Notifications
+                <span id="notificationBadge"
+                      class="notification-badge"
+                      hidden>0</span>
+            </a>
+        </nav>
+
+        <button class="logout-btn" onclick="logout()">↪ Logout</button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div>
+                <h2>Student Dashboard</h2>
+                <p>Welcome back! Continue your learning journey.</p>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="dashboard-search">
+                    <input
+                        type="text"
+                        id="dashboardSearch"
+                        placeholder="Search courses, quizzes..."
+                        onkeydown="if(event.key === 'Enter') searchDashboard()"
+                    >
+
+                    <button onclick="searchDashboard()">🔍</button>
+                </div>
+
+                <a href="profile.html" class="profile-link">
+                    <div class="top-avatar">H</div>
+                    <span id="topStudentName">Student</span>
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+            <div>
+                <h1>
+                    Welcome back,
+                    <span id="welcomeStudentName">Student</span>! 👋
+                </h1>
+
+                <p>Keep learning, keep growing. Your future starts here.</p>
+
+                <a href="course.html?course=HTML%20%26%20CSS"
+                   class="primary-btn">
+                    Continue Learning
+                </a>
+            </div>
+
+            <div class="welcome-illustration">🎓</div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <div>
+                    <h3>4</h3>
+                    <p>Enrolled Courses</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">✅</div>
+                <div>
+                    <h3 id="completedLessons">0</h3>
+                    <p>Completed Lessons</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">📝</div>
+                <div>
+                    <h3 id="assignmentCount">0</h3>
+                    <p>Submitted Assignments</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">🏆</div>
+                <div>
+                    <h3 id="quizCount">0</h3>
+                    <p>Quiz Attempts</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- MY COURSES -->
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Courses</h2>
+                    <p>Continue learning from where you stopped.</p>
+                </div>
+
+                <a href="course.html">View All →</a>
+            </div>
+
+
+            <div class="courses-grid">
+
+
+                <!-- HTML AND CSS -->
+                <div class="course-card">
+
+                    <div class="course-icon html-icon">🌐</div>
+
+                    <h3>HTML & CSS</h3>
+
+                    <p>Learn website structure and styling.</p>
+
+                    <div class="progress-info">
+                        <span>Course Progress</span>
+                        <strong id="htmlProgressText">0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div id="htmlProgress" class="progress-fill"></div>
+                    </div>
+
+                    <span id="htmlBadge" class="completion-badge" hidden>
+                        ✓ Course Completed
+                    </span>
+
+                    <button onclick="continueCourse('HTML & CSS')">
+                        Continue Course →
+                    </button>
+
+                </div>
+
+
+                <!-- JAVASCRIPT -->
+                <div class="course-card">
+
+                    <div class="course-icon js-icon">💻</div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>Learn programming and interactive websites.</p>
+
+                    <div class="progress-info">
+                        <span>Course Progress</span>
+                        <strong id="jsProgressText">0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div id="jsProgress" class="progress-fill"></div>
+                    </div>
+
+                    <span id="jsBadge" class="completion-badge" hidden>
+                        ✓ Course Completed
+                    </span>
+
+                    <button onclick="continueCourse('JavaScript')">
+                        Continue Course →
+                    </button>
+
+                </div>
+
+
+                <!-- PYTHON -->
+                <div class="course-card">
+
+                    <div class="course-icon python-icon">🐍</div>
+
+                    <h3>Python Programming</h3>
+
+                    <p>Understand Python programming basics.</p>
+
+                    <div class="progress-info">
+                        <span>Course Progress</span>
+                        <strong id="pythonProgressText">0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div id="pythonProgress" class="progress-fill"></div>
+                    </div>
+
+                    <span id="pythonBadge" class="completion-badge" hidden>
+                        ✓ Course Completed
+                    </span>
+
+                    <button onclick="continueCourse('Python Programming')">
+                        Continue Course →
+                    </button>
+
+                </div>
+
+
+                <!-- MATHEMATICS -->
+                <div class="course-card">
+
+                    <div class="course-icon math-icon">📐</div>
+
+                    <h3>Mathematics</h3>
+
+                    <p>Improve your mathematical skills.</p>
+
+                    <div class="progress-info">
+                        <span>Course Progress</span>
+                        <strong id="mathProgressText">0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div id="mathProgress" class="progress-fill"></div>
+                    </div>
+
+                    <span id="mathBadge" class="completion-badge" hidden>
+                        ✓ Course Completed
+                    </span>
+
+                    <button onclick="continueCourse('Mathematics')">
+                        Continue Course →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDENT PROGRESS OVERVIEW -->
+        <section class="progress-overview">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Progress Report</h2>
+                    <p>A quick look at how you are progressing across your courses.</p>
+                </div>
+                <a href="progress-report.html">View Full Report →</a>
+            </div>
+
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <h3>Overall Course Progress</h3>
+
+                    <div class="overview-number" id="overallProgress">
+                        0%
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"
+                             id="overallProgressBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="overview-card">
+                    <h3>Average Quiz Score</h3>
+
+                    <div class="overview-number" id="averageQuizScore">
+                        0%
+                    </div>
+
+                    <p>Based on your quiz attempts</p>
+                </div>
+
+
+                <div class="overview-card">
+                    <h3>Assignments Submitted</h3>
+
+                    <div class="overview-number" id="overviewAssignments">
+                        0
+                    </div>
+
+                    <p>Completed submissions</p>
+                </div>
+
+            </div>
+
+            <div class="course-progress-preview" id="courseProgressPreview"></div>
+
+        </section>
+
+        <!-- QUIZ AND CERTIFICATE HIGHLIGHTS -->
+        <section class="dashboard-feature-grid">
+
+            <div class="content-box quiz-summary">
+                <div class="section-heading">
+                    <div>
+                        <h2>Quiz Center</h2>
+                        <p>Practice what you have learned and review your latest scores.</p>
+                    </div>
+                    <a href="quiz.html">Start a Quiz →</a>
+                </div>
+
+                <div class="quiz-summary-stats">
+                    <div>
+                        <span id="dashboardQuizAttempts">0</span>
+                        <p>Attempts</p>
+                    </div>
+                    <div>
+                        <span id="dashboardQuizAverage">0%</span>
+                        <p>Average score</p>
+                    </div>
+                    <div>
+                        <span id="dashboardQuizBest">—</span>
+                        <p>Personal best</p>
+                    </div>
+                </div>
+
+                <div id="dashboardQuizHistory" class="quiz-history">
+                    <p class="empty-state">Your quiz results will appear here after your first attempt.</p>
+                </div>
+
+                <a href="quiz.html" class="feature-action">Take the HTML &amp; CSS quiz <span>→</span></a>
+            </div>
+
+            <div class="content-box certificate-summary">
+                <div class="section-heading">
+                    <div>
+                        <h2>My Certificates</h2>
+                        <p>Celebrate courses you have completed.</p>
+                    </div>
+                    <a href="certificate.html">View All →</a>
+                </div>
+
+                <div id="dashboardCertificates" class="certificate-preview-list">
+                    <p class="empty-state">Complete all lessons in a course to earn your certificate.</p>
+                </div>
+
+                <a href="certificate.html" class="feature-action">Open certificate center <span>→</span></a>
+            </div>
+
+        </section>
+
+
+        <!-- LOWER CONTENT -->
+        <section class="bottom-grid">
+
+
+            <!-- LIVE CLASSES -->
+            <div class="content-box">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Upcoming Live Classes</h2>
+                        <p>Join your scheduled learning sessions.</p>
+                    </div>
+
+                    <a href="live-classes.html">View All →</a>
+                </div>
+
+
+                <div class="class-item">
+
+                    <div class="class-icon">💻</div>
+
+                    <div class="class-details">
+                        <h3>Introduction to JavaScript</h3>
+                        <p>Today • 10:00 AM</p>
+                    </div>
+
+                    <button onclick="joinClass('Introduction to JavaScript')">
+                        Join
+                    </button>
+
+                </div>
+
+
+                <div class="class-item">
+
+                    <div class="class-icon">📐</div>
+
+                    <div class="class-details">
+                        <h3>Mathematics Practice</h3>
+                        <p>Tomorrow • 11:30 AM</p>
+                    </div>
+
+                    <button onclick="joinClass('Mathematics Practice')">
+                        Join
+                    </button>
+
+                </div>
+
+
+                <div class="class-item">
+
+                    <div class="class-icon">🐍</div>
+
+                    <div class="class-details">
+                        <h3>Python Basics</h3>
+                        <p>Friday • 02:00 PM</p>
+                    </div>
+
+                    <button onclick="joinClass('Python Basics')">
+                        Join
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACCESS -->
+            <div class="content-box">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Access</h2>
+                        <p>Explore your learning tools.</p>
+                    </div>
+                </div>
+
+
+                <div class="quick-access-grid">
+
+                    <a href="quiz.html" class="quick-card">
+                        <span>❓</span>
+                        <p>Take a Quiz</p>
+                    </a>
+
+                    <a href="assignments.html" class="quick-card">
+                        <span>📝</span>
+                        <p>Assignments</p>
+                    </a>
+
+                    <a href="study-materials.html" class="quick-card">
+                        <span>📖</span>
+                        <p>Study Materials</p>
+                    </a>
+
+                    <a href="performance.html" class="quick-card">
+                        <span>📊</span>
+                        <p>Performance</p>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RECENT LEARNING ACTIVITY -->
+        <section class="content-box activity-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Learning Activity</h2>
+                    <p>Keep track of your latest activities.</p>
+                </div>
+            </div>
+
+            <div id="recentActivities" class="activity-list">
+                <p class="no-activity">Your learning activities will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- STUDY MATERIALS BANNER -->
+        <section class="materials-banner">
+
+            <div>
+                <h2>Make Learning Easier! 📚</h2>
+
+                <p>
+                    Access notes, guides and practice materials
+                    to improve your skills.
+                </p>
+
+                <a href="study-materials.html">
+                    Explore Study Materials →
+                </a>
+            </div>
+
+            <div class="materials-emoji">📚</div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>
+                © 2026 Vedantu Student Learning Platform |
+                Capstone Project
+            </p>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- DASHBOARD JAVASCRIPT -->
+<script src="js/dashboard.js"></script>
+
+
+</body>
+</html>

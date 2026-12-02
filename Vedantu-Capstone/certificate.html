@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Certificates | Vedantu</title>
+    <link rel="stylesheet" href="css/certificate.css">
+</head>
+<body>
+    <header class="page-header">
+        <a href="dashboard.html" class="brand">Vedantu<span>.</span></a>
+        <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">YOUR ACHIEVEMENTS</p>
+            <h1>My Certificates</h1>
+            <p>Certificates are awarded when you complete every lesson in a course.</p>
+        </section>
+
+        <section class="certificate-stats" aria-label="Certificate summary">
+            <div class="summary-card">
+                <span class="summary-icon">🏆</span>
+                <div>
+                    <strong id="earned-count">0</strong>
+                    <p>Certificates earned</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon">📚</span>
+                <div>
+                    <strong id="in-progress-count">0</strong>
+                    <p>Courses remaining</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Completed courses</h2>
+                    <p>Select a certificate to preview or print it.</p>
+                </div>
+            </div>
+            <div id="certificate-list" class="certificate-list"></div>
+            <p id="certificate-empty" class="empty-state" hidden>
+                No certificates yet. Finish all five lessons in any course to earn your first one.
+            </p>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Course progress</h2>
+                    <p>Keep going - your next certificate is within reach.</p>
+                </div>
+            </div>
+            <div id="course-progress-list" class="course-progress-list"></div>
+        </section>
+
+        <section id="certificate-preview" class="certificate-preview" aria-live="polite" hidden>
+            <div class="certificate-border">
+                <p class="certificate-brand">VEDANTU LEARNING</p>
+                <span class="certificate-medal">🏆</span>
+                <p class="certificate-kicker">CERTIFICATE OF COMPLETION</p>
+                <h2>This certificate is proudly presented to</h2>
+                <p class="recipient-name" id="certificate-recipient"></p>
+                <p class="certificate-copy">for successfully completing the course</p>
+                <h3 id="certificate-course"></h3>
+                <p class="certificate-date">Issued <span id="certificate-date"></span></p>
+            </div>
+            <button type="button" class="print-button" onclick="window.print()">Print Certificate</button>
+        </section>
+    </main>
+
+    <script src="js/certificate.js"></script>
+</body>
+</html>

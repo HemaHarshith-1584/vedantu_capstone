@@ -1,0 +1,89 @@
+
+HTML PRACTICE QUESTIONS
+
+SECTION A: BASIC QUESTIONS
+
+1. What is HTML?
+2. Expand HTML.
+3. What is an HTML element?
+4. What is the purpose of the title tag?
+5. Which tag is used to create a paragraph?
+6. Which tag is used to insert an image?
+7. Which tag creates a hyperlink?
+8. What is the difference between id and class?
+9. What is the purpose of the alt attribute?
+10. What is semantic HTML?
+
+SECTION B: PRACTICAL QUESTIONS
+
+1. Create a webpage with a heading and paragraph.
+
+2. Create an ordered list of five subjects.
+
+3. Create an unordered list of five fruits.
+
+4. Create a table with columns:
+   Name, Register Number and Marks.
+
+5. Create a form containing:
+   Name, Email, Password and Submit button.
+
+6. Add an image to a webpage.
+
+7. Create a hyperlink to Google.
+
+8. Create a webpage with header, navigation, main and footer.
+
+SECTION C: MINI TASK
+
+Create a Student Registration Form.
+
+Requirements:
+- Student name
+- Email address
+- Phone number
+- Gender
+- Course selection
+- Submit button
+
+SAMPLE HTML:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="tel">
+
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>
+
+SECTION D: CHALLENGE
+
+Create a personal portfolio webpage using:
+- Heading
+- Profile image
+- About section
+- Skills list
+- Contact information

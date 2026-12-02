@@ -1,0 +1,115 @@
+
+HTML COMPLETE NOTES
+
+1. INTRODUCTION TO HTML
+
+HTML stands for HyperText Markup Language.
+It is used to create the structure of web pages.
+HTML is not a programming language. It is a markup language.
+
+2. BASIC HTML STRUCTURE
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>Welcome to HTML.</p>
+</body>
+</html>
+
+3. IMPORTANT HTML TAGS
+
+<h1> to <h6> - Headings
+<p> - Paragraph
+<br> - Line break
+<hr> - Horizontal line
+<b> - Bold text
+<i> - Italic text
+<u> - Underlined text
+<a> - Hyperlink
+<img> - Image
+<ul> - Unordered list
+<ol> - Ordered list
+<li> - List item
+<table> - Table
+<form> - Form
+<input> - Input field
+<button> - Button
+
+4. HTML ATTRIBUTES
+
+Attributes provide additional information about HTML elements.
+
+Examples:
+
+href - Specifies a link destination.
+src - Specifies an image or media source.
+alt - Alternative text for an image.
+id - Gives an element a unique identifier.
+class - Groups elements for styling.
+
+5. HTML LISTS
+
+Unordered list:
+
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+</ul>
+
+Ordered list:
+
+<ol>
+    <li>Learn HTML</li>
+    <li>Learn CSS</li>
+</ol>
+
+6. HTML LINKS AND IMAGES
+
+<a href="https://example.com">Visit Website</a>
+
+<img src="image.jpg" alt="Sample Image">
+
+7. HTML TABLES
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td>Harshith</td>
+        <td>18</td>
+    </tr>
+</table>
+
+8. HTML FORMS
+
+<form>
+    <label>Name:</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter email">
+
+    <button type="submit">Submit</button>
+</form>
+
+9. SEMANTIC HTML
+
+<header> - Header section
+<nav> - Navigation links
+<main> - Main content
+<section> - Content section
+<article> - Independent content
+<footer> - Footer section
+
+10. IMPORTANT POINTS
+
+- HTML defines webpage structure.
+- HTML elements are represented using tags.
+- Most elements have opening and closing tags.
+- HTML files usually use the .html extension.

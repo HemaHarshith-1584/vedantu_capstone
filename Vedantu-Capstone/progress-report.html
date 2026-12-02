@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Report | Vedantu</title>
+    <link rel="stylesheet" href="css/progress-report.css">
+</head>
+<body>
+    <header class="page-header">
+        <a href="dashboard.html" class="brand">Vedantu<span>.</span></a>
+        <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro">
+            <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+            <h1 id="report-title">Progress Report</h1>
+            <p>Review your course completion, quiz results, and learning milestones.</p>
+        </section>
+
+        <section class="summary-grid" aria-label="Learning summary">
+            <div class="summary-card">
+                <span class="summary-icon">📚</span>
+                <div>
+                    <strong id="report-lessons">0 / 20</strong>
+                    <p>Lessons completed</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon">📈</span>
+                <div>
+                    <strong id="report-progress">0%</strong>
+                    <p>Overall course progress</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon">❓</span>
+                <div>
+                    <strong id="report-quiz-average">0%</strong>
+                    <p>Average quiz score</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon">📝</span>
+                <div>
+                    <strong id="report-assignments">0</strong>
+                    <p>Assignments submitted</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="report-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Course progress</h2>
+                    <p>Each course contains five lessons.</p>
+                </div>
+                <a href="course.html?course=HTML%20%26%20CSS">Continue learning →</a>
+            </div>
+            <div id="report-courses" class="course-report-list"></div>
+        </section>
+
+        <section class="report-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Quiz results</h2>
+                    <p>Recent attempts are shown first.</p>
+                </div>
+                <a href="quiz.html">Take a quiz →</a>
+            </div>
+            <div id="report-quizzes" class="quiz-report-list"></div>
+            <p id="quiz-empty" class="empty-state" hidden>
+                No quiz results yet. Take a quiz to start tracking your scores.
+            </p>
+        </section>
+
+        <section class="report-note">
+            <span>✨</span>
+            <div>
+                <h2>Keep your momentum going</h2>
+                <p>Complete every lesson in a course to unlock a certificate.</p>
+            </div>
+            <a href="certificate.html">View certificates →</a>
+        </section>
+    </main>
+
+    <script src="js/progress-report.js"></script>
+</body>
+</html>

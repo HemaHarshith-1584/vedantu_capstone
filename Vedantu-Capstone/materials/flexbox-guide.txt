@@ -1,0 +1,118 @@
+
+CSS FLEXBOX COMPLETE GUIDE
+
+1. INTRODUCTION
+
+Flexbox means Flexible Box Layout.
+
+It is a CSS layout system used to arrange elements in rows or columns.
+
+2. FLEX CONTAINER
+
+To enable Flexbox:
+
+.container {
+    display: flex;
+}
+
+3. FLEX DIRECTION
+
+flex-direction: row;
+flex-direction: column;
+flex-direction: row-reverse;
+flex-direction: column-reverse;
+
+4. JUSTIFY CONTENT
+
+Controls alignment along the main axis.
+
+justify-content: flex-start;
+justify-content: flex-end;
+justify-content: center;
+justify-content: space-between;
+justify-content: space-around;
+justify-content: space-evenly;
+
+5. ALIGN ITEMS
+
+Controls alignment along the cross axis.
+
+align-items: stretch;
+align-items: flex-start;
+align-items: flex-end;
+align-items: center;
+
+6. FLEX WRAP
+
+flex-wrap: nowrap;
+flex-wrap: wrap;
+flex-wrap: wrap-reverse;
+
+7. GAP
+
+The gap property creates space between items.
+
+gap: 20px;
+row-gap: 10px;
+column-gap: 15px;
+
+8. FLEX GROW
+
+flex-grow: 1;
+
+Allows an item to take up available space.
+
+9. FLEX SHRINK
+
+flex-shrink: 1;
+
+Controls how an item shrinks when space is limited.
+
+10. FLEX BASIS
+
+flex-basis: 200px;
+
+Sets the initial size of a flex item.
+
+11. COMPLETE EXAMPLE
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: lightblue;
+    padding: 30px;
+    width: 100px;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+</div>
+
+</body>
+</html>
+
+12. ADVANTAGES
+
+- Easy alignment of elements.
+- Helps create responsive layouts.
+- Supports horizontal and vertical arrangements.
+- Reduces the need for floats.

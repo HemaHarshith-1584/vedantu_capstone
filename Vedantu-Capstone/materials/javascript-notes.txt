@@ -1,0 +1,190 @@
+
+JAVASCRIPT COMPLETE NOTES
+
+1. INTRODUCTION
+
+JavaScript is a programming language used to make websites interactive.
+
+It can handle events, calculations, form validation and dynamic webpage content.
+
+2. VARIABLES
+
+Variables store data.
+
+let name = "Harshith";
+const age = 18;
+var city = "India";
+
+let - Value can be reassigned.
+const - Cannot be reassigned.
+var - Older variable declaration.
+
+3. DATA TYPES
+
+String:
+let name = "Harshith";
+
+Number:
+let age = 18;
+
+Boolean:
+let isStudent = true;
+
+Undefined:
+let result;
+
+Null:
+let value = null;
+
+Array:
+let subjects = ["HTML", "CSS", "JavaScript"];
+
+Object:
+let student = {
+    name: "Harshith",
+    age: 18
+};
+
+4. OPERATORS
+
+Arithmetic:
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+% Modulus
+
+Comparison:
+== Equal value
+=== Equal value and type
+!= Not equal
+> Greater than
+< Less than
+>= Greater than or equal
+<= Less than or equal
+
+Logical:
+&& AND
+|| OR
+! NOT
+
+5. CONDITIONAL STATEMENTS
+
+let marks = 75;
+
+if (marks >= 50) {
+    console.log("Pass");
+} else {
+    console.log("Fail");
+}
+
+6. LOOPS
+
+For loop:
+
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+
+While loop:
+
+let i = 1;
+
+while (i <= 5) {
+    console.log(i);
+    i++;
+}
+
+7. FUNCTIONS
+
+function greet() {
+    console.log("Hello Harshith");
+}
+
+greet();
+
+Function with parameters:
+
+function add(a, b) {
+    return a + b;
+}
+
+console.log(add(10, 20));
+
+8. ARRAYS
+
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits.push("Orange");
+fruits.pop();
+
+console.log(fruits.length);
+
+9. OBJECTS
+
+let student = {
+    name: "Harshith",
+    age: 18,
+    course: "Web Development"
+};
+
+console.log(student.name);
+
+10. DOM MANIPULATION
+
+DOM stands for Document Object Model.
+
+It allows JavaScript to access and change HTML elements.
+
+document.getElementById("title");
+document.querySelector(".heading");
+
+Example:
+
+document.getElementById("title").innerHTML = "Welcome";
+
+11. EVENTS
+
+Events are actions performed by users.
+
+onclick
+onchange
+onmouseover
+onkeydown
+onsubmit
+
+Example:
+
+<button onclick="alert('Hello')">Click Me</button>
+
+12. LOCAL STORAGE
+
+Local storage stores data in the browser.
+
+localStorage.setItem("name", "Harshith");
+
+let name = localStorage.getItem("name");
+
+localStorage.removeItem("name");
+
+13. JSON
+
+JSON stands for JavaScript Object Notation.
+
+It is used to store and exchange data.
+
+let student = {
+    "name": "Harshith",
+    "age": 18
+};
+
+let data = JSON.stringify(student);
+let result = JSON.parse(data);
+
+14. IMPORTANT POINTS
+
+- JavaScript makes websites interactive.
+- JavaScript can manipulate the DOM.
+- Functions help reuse code.
+- Events respond to user actions.
+- Local storage saves browser data.

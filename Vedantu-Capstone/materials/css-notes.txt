@@ -1,0 +1,160 @@
+
+CSS COMPLETE NOTES
+
+1. INTRODUCTION TO CSS
+
+CSS stands for Cascading Style Sheets.
+CSS is used to style HTML elements.
+It controls colors, fonts, spacing, backgrounds and layouts.
+
+2. TYPES OF CSS
+
+1. Inline CSS
+CSS is written inside an HTML element.
+
+<p style="color: red;">Hello</p>
+
+2. Internal CSS
+CSS is written inside the style tag.
+
+<style>
+p {
+    color: blue;
+}
+</style>
+
+3. External CSS
+CSS is written in a separate .css file.
+
+<link rel="stylesheet" href="style.css">
+
+3. CSS SYNTAX
+
+selector {
+    property: value;
+}
+
+Example:
+
+h1 {
+    color: blue;
+    font-size: 30px;
+}
+
+4. CSS SELECTORS
+
+Element selector:
+
+p {
+    color: red;
+}
+
+Class selector:
+
+.heading {
+    color: blue;
+}
+
+ID selector:
+
+#title {
+    font-size: 25px;
+}
+
+Universal selector:
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+5. CSS COLORS AND BACKGROUNDS
+
+color: red;
+background-color: yellow;
+background-image: url("image.jpg");
+opacity: 0.8;
+
+6. CSS FONTS
+
+font-family: Arial;
+font-size: 20px;
+font-weight: bold;
+font-style: italic;
+text-align: center;
+text-decoration: underline;
+
+7. CSS BOX MODEL
+
+The CSS box model contains:
+
+1. Content
+2. Padding
+3. Border
+4. Margin
+
+Example:
+
+div {
+    width: 200px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+8. CSS DISPLAY
+
+display: block;
+display: inline;
+display: inline-block;
+display: none;
+display: flex;
+display: grid;
+
+9. CSS FLEXBOX
+
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: row;
+gap: 20px;
+
+10. CSS GRID
+
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+
+11. CSS POSITION
+
+position: static;
+position: relative;
+position: absolute;
+position: fixed;
+position: sticky;
+
+12. CSS BORDER AND SHADOW
+
+border: 1px solid black;
+border-radius: 10px;
+box-shadow: 2px 2px 5px gray;
+
+13. CSS RESPONSIVE DESIGN
+
+Responsive design makes websites work on different screen sizes.
+
+Example:
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+}
+
+14. IMPORTANT POINTS
+
+- CSS styles HTML webpages.
+- External CSS improves code organization.
+- Flexbox is useful for one-dimensional layouts.
+- Grid is useful for two-dimensional layouts.
+- Media queries help create responsive websites.

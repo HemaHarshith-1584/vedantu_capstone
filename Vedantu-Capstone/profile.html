@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Vedantu</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="dashboard.html" class="logo">Vedantu<span>.</span></a>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="live-classes.html">Live Classes</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="quiz.html">Quizzes</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <h1>My Profile 👤</h1>
+        <p>Manage your student account information.</p>
+    </section>
+
+    <section class="profile-card">
+
+        <div class="profile-header">
+            <div class="avatar" id="avatar">H</div>
+            <div>
+                <h2 id="displayName">Hema Harshith</h2>
+                <p>Vedantu Student</p>
+                <span class="active-status">● Active Student</span>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Personal Information</h3>
+
+            <div class="detail-grid">
+                <div>
+                    <label>Full Name</label>
+                    <p id="nameValue">Hema Harshith</p>
+                </div>
+
+                <div>
+                    <label>Email Address</label>
+                    <p id="emailValue">student@example.com</p>
+                </div>
+
+                <div>
+                    <label>Phone Number</label>
+                    <p id="phoneValue">Not provided</p>
+                </div>
+
+                <div>
+                    <label>Enrolled Course</label>
+                    <p id="courseValue">Web Development</p>
+                </div>
+            </div>
+
+            <button class="edit-btn" onclick="openEditForm()">
+                ✏️ Edit Profile
+            </button>
+        </div>
+
+    </section>
+
+    <section class="learning-card">
+        <h3>Learning Summary</h3>
+
+        <div class="summary-grid">
+            <div>
+                <h2>04</h2>
+                <p>Enrolled Courses</p>
+            </div>
+
+            <div>
+                <h2>75%</h2>
+                <p>Overall Progress</p>
+            </div>
+
+            <div>
+                <h2>12</h2>
+                <p>Learning Hours</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Vedantu Learning Platform | Capstone Project Demo
+    </footer>
+
+</main>
+
+<!-- Edit Profile Modal -->
+<div class="modal" id="editModal">
+    <div class="modal-content">
+
+        <button class="close-btn" onclick="closeEditForm()">×</button>
+
+        <h2>Edit Your Profile</h2>
+        <p>Update your student information below.</p>
+
+        <form id="profileForm">
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number">
+
+            <label for="course">Enrolled Course</label>
+            <select id="course">
+                <option>Web Development</option>
+                <option>JavaScript Programming</option>
+                <option>Python Programming</option>
+                <option>Programming Basics</option>
+            </select>
+
+            <button type="submit" class="save-btn">Save Changes</button>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+</html>

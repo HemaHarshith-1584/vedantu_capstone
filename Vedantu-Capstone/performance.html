@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Performance | Vedantu</title>
+    <link rel="stylesheet" href="css/performance.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="dashboard.html" class="logo">Vedantu</a>
+    <a href="dashboard.html" class="back-link">← Dashboard</a>
+</header>
+
+<main class="container">
+
+    <section class="heading">
+        <span>STUDENT ANALYTICS</span>
+        <h1>My Performance</h1>
+        <p>Track your learning progress and improve your skills.</p>
+    </section>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <span>📚</span>
+            <h2 id="completedLessons">0</h2>
+            <p>Completed Lessons</p>
+        </div>
+
+        <div class="stat-card">
+            <span>📝</span>
+            <h2 id="quizCount">0</h2>
+            <p>Quizzes Completed</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🏆</span>
+            <h2 id="averageScore">0%</h2>
+            <p>Average Quiz Score</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🎯</span>
+            <h2 id="overallProgress">0%</h2>
+            <p>Lesson Progress</p>
+        </div>
+    </section>
+
+    <section class="content-card">
+        <h2>Learning Progress</h2>
+        <p>Overall lesson completion</p>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+
+        <h3 id="progressLabel">0% Completed</h3>
+    </section>
+
+    <section class="content-card">
+        <h2>Course Performance</h2>
+        <div id="coursePerformance"></div>
+    </section>
+
+    <section class="content-card">
+        <h2>Quiz Performance</h2>
+        <div id="quizPerformance"></div>
+    </section>
+
+    <section class="content-card">
+        <h2>Assignment Progress</h2>
+        <div id="assignmentPerformance"></div>
+    </section>
+
+</main>
+
+<script src="js/performance.js"></script>
+</body>
+</html>
